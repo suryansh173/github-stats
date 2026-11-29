@@ -134,22 +134,22 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #DA5B0B; 
-  width: 40.649%;
+  width: 40.653%;
 " class="progress-item"></span><span style="
   background-color: #f34b7d; 
-  width: 29.180%;
+  width: 29.184%;
 " class="progress-item"></span><span style="
   background-color: #f1e05a; 
-  width: 12.026%;
+  width: 12.028%;
 " class="progress-item"></span><span style="
   background-color: #3572A5; 
-  width: 11.311%;
+  width: 11.312%;
 " class="progress-item"></span><span style="
   background-color: #e34c26; 
-  width: 3.972%;
+  width: 3.960%;
 " class="progress-item"></span><span style="
   background-color: #663399; 
-  width: 2.373%;
+  width: 2.374%;
 " class="progress-item"></span><span style="
   background-color: #b07219; 
   width: 0.489%;
@@ -237,7 +237,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">HTML</span>
-  <span class="percent">3.97%</span>
+  <span class="percent">3.96%</span>
 </li>
 <li style="animation-delay: 900ms;">
   <svg 
